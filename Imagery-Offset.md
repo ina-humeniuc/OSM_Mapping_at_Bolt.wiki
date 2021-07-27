@@ -1,5 +1,9 @@
 Different Imagery providers help in georeferencing their imagery, but occasionally the images can be out of position. This is due to when a flat image is stretched over an area of Earth with many contours resulting in misalignment of data from its true position by more than many meters.
+
 Example - Way-i'd - w477916989, w477917009
+![pasted image 0](https://user-images.githubusercontent.com/84369801/127116847-7cb75133-0793-4b33-8db4-d7db4d6ac6a7.png)
+
+Offset Imagery compared to Maxar in Accra (Ghana) - Existing data created referring to Bing
 
 # Correcting Imagery Offset
  
@@ -11,6 +15,9 @@ The best references for adjusting imagery are GPS tracks that follow roads.  Sin
   * Click on the download button
   * Check the box next to “Raw GPS Data” - This will download an additional layer to JOSM containing GPS tracks. Depending on how many tracks have been uploaded by OSM users, you may see few tracks (or even no tracks or many tracks)
   * Ignoring the box that pops up, use your mouse to drag the imagery layer so that it aligns correctly with the GPS tracks. The GPS tracks should line up with the roads on the imagery as closely as possible. You will see the offset numbers in the box change.
+
+![pasted image 0 (1)](https://user-images.githubusercontent.com/84369801/127117136-5ce011bc-c926-4351-8aad-4197f0e3065b.png)
+
   * If you like, you can save these offset settings by entering a bookmark name and then clicking OK. You can then automatically apply the same settings later by going to Imagery ‣ Imagery offset and clicking on your bookmark.
   * If you do not want to save the offset, simply click OK without entering a bookmark name.
 # 
@@ -25,6 +32,14 @@ Below are the steps followed:
     CloudFront-Policy
     CloudFront-Signature
   * Add the following TMS entry under Imagery Preferences in JOSM, replacing MYVALUE with what you got from your browser
+
+![1](https://user-images.githubusercontent.com/84369801/127117279-55707651-f00b-45ee-8a28-e6e3d6173170.png)
+
+![4](https://user-images.githubusercontent.com/84369801/127117162-74e77c88-519b-4e13-af37-06e6091ed17a.png)
+
+![3](https://user-images.githubusercontent.com/84369801/127117186-589cf559-ac7b-40a5-8cfa-95ad6e90e44d.png)
+
+![2](https://user-images.githubusercontent.com/84369801/127117233-fa3ba3e0-ef6e-4a40-817c-27a1f610fa54.png)
 
 **METHOD - 3 : No Public GPS Traces / Strava**
  
@@ -47,7 +62,7 @@ HOW TO CHECK IF EXISTING OFFSETS CAN BE USED IN JOSM
   * After validating the offset distance in both josm and database check for the number in the upper right corner
   * If this is greater than 2 km, it implies that existing offset is no longer valid and we have to create a new imagery offset
 
-
+![pasted image 0 (2)](https://user-images.githubusercontent.com/84369801/127117078-3925b5e0-8162-4662-b80c-e635f93c5abd.png)
  
 Adherence to this process of checking existing offsets before start of mapping will ensure data consistency across any location
 
