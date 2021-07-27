@@ -25,8 +25,9 @@ Below is the detailed process description on how Bolt does mapping:
    3. Use JOSM with GPS traces and best imagery as reference
    4. Visually identify missing roads and add them
    5. Correct classification and attribute errors in existing data
-   6. Run validation and fix all errors and warnings
-   7. Upload changeset with appropriate comments
+   6. Correct offset for roads
+   7. Run validation and fix all errors and warnings
+   8. Upload changeset with appropriate comments
 # Tools & Other Practices
 The team will use JOSM for completing the task. JOSM has the OSM and Bolt GPS traces (internal and non-downloadable file), and validation warnings for road networks and other possible issues that are important to prevent improper changes.
 
