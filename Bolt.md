@@ -25,7 +25,7 @@ Below is the detailed process description on how Bolt does mapping:
    3. Use JOSM with GPS traces and best imagery as reference
    4. Visually identify missing roads and add them
    5. Correct classification and attribute errors in existing data
-   6. Correct offset for roads
+   6. Correct [offset](https://github.com/ina-humeniuc/OSM_Mapping_at_Bolt/wiki/Imagery-Offset) for roads
    7. Run validation and fix all errors and warnings
    8. Upload changeset with appropriate comments
 # Tools & Other Practices
