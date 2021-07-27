@@ -1,3 +1,34 @@
 Below is a list of the team members supporting the mapping projects.
 
-Bolt001, Bolt002, Bolt003, Bolt004, Bolt005, Bolt006, Bolt007, Bolt008, Bolt009, Bolt010, Bolt011, Bolt012, Bolt013, Bolt014, Bolt015, Bolt016, Bolt017, Bolt018, Bolt019, Bolt020, Bolt021, Bolt022, Bolt023, Bolt024, Bolt025, Bolt026, Bolt027, Bolt030
+|User|Staus|
+|:---|:---|
+|Bolt001| Active| 
+|Bolt002| Active| 
+|Bolt003| Active|
+|Bolt004| Active|
+|Bolt005| Active|
+|Bolt006| Active|
+|Bolt007| Active|
+|Bolt008| Active|
+|Bolt009| Active|
+|Bolt010| Active|
+|Bolt011| Active|
+|Bolt012| Active|
+|Bolt013| Active|
+|Bolt014| Active|
+|Bolt015| Active|
+|Bolt016| Active|
+|Bolt017| Active|
+|Bolt018| Active|
+|Bolt019| Active|
+|Bolt020| Active|
+|Bolt021| Active|
+|Bolt022| Active|
+|Bolt023| Active|
+|Bolt024| Active|
+|Bolt025| Active|
+|Bolt026| Active|
+|Bolt027| Active|
+|Bolt028| Active|
+|Bolt029| Active|
+|Bolt030| Active|
